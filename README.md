@@ -1,5 +1,7 @@
 # libpamc-204
 
+PAMC-204 / PAMC-204A対応
+
 クロスプラットフォーム対応のPAMC204制御用ライブラリです。  
 Windows では DLL、Linux/WSL2 では SO としてビルドできます。
 
