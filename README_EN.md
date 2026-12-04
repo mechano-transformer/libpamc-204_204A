@@ -1,5 +1,8 @@
 # libpamc-204
 
+PAMC-204 / PAMC-204A対応  
+Supports PAMC-204 and PAMC-204A.
+
 A cross-platform library for controlling PAMC204.  
 It can be built as a DLL on Windows and as an SO on Linux/WSL2.
 
